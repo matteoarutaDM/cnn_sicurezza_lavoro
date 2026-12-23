@@ -1,0 +1,8 @@
+ultralytics 
+torch 
+torchvision 
+pyyaml 
+matplotlib
+pandas
+seaborn
+tqdm
